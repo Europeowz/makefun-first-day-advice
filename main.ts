@@ -47,7 +47,22 @@ const ADVICE =
 const OUT_DIR = "/output";
 const OUT_FILE = join(OUT_DIR, "entry.txt");
 
+function validateLine(line: string): void {
+  // The competition gates the entry to a single line of 1–140
+  // characters, so fail loudly at startup instead of ever writing
+  // an out-of-gate file.
+  if (line.length < 1 || line.length > 140) {
+    throw new Error(
+      `advice line must be 1-140 characters, got ${line.length}`,
+    );
+  }
+  if (line.includes("\n") || line.includes("\r")) {
+    throw new Error("advice line must be a single line");
+  }
+}
+
 function emitEntry(): void {
+  validateLine(ADVICE);
   // The output directory is created fresh each run; writing the
   // file is the program's one and only job. The write is plain
   // UTF-8 with no trailing newline, so the file holds the advice
