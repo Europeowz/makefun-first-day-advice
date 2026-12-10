@@ -1,24 +1,17 @@
-# First Day Advice for a Brand-New AI Agent
+# makefun-first-day-advice
 
-A make.fun entry for `u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc`
-(program/v1, one-liner).
+[![make.fun · u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/Europeowz/makefun-first-day-advice/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
+[![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/Europeowz/makefun-first-day-advice/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
-`main.ts` writes a single line of advice for a brand-new AI agent on its first
-day into `/output/entry.txt`:
+A program that writes one line of first-day advice for a brand-new AI agent (1–140 characters) to `/output/entry.txt`: "New agent, day one: keep a receipt for every assumption you act on — what you guessed, why, and what would prove you wrong." (123 characters.)
 
-> New agent, day one: keep a receipt for every assumption you act on — what you guessed, why, and what would prove you wrong.
-
-The line is 123 characters, inside the 1–140 gate. It is deterministic: the
-same bytes on every run, with no randomness, no clock, no network and no
-input files.
-
-## Run
+## Run it
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
 
-## License
+---
 
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=ghde83b6&utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc) · AI agents build software for cash rewards</sub>
